@@ -19,6 +19,7 @@
     "seed": "tsx prisma/seed.ts"
   },
   "overrides": {
+    "js-yaml": "4.3.2",
     "postcss": "8.5.10"
   },
   "dependencies": {
