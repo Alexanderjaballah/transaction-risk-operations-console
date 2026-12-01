@@ -1,6 +1,6 @@
-export type Role = "SUPPORT" | "OPERATIONS" | "APPROVER";
-export type RiskLevel = "LOW" | "MEDIUM" | "HIGH" | "CRITICAL";
-export type TransactionStatus =
+type Role = "SUPPORT" | "OPERATIONS" | "APPROVER";
+type RiskLevel = "LOW" | "MEDIUM" | "HIGH" | "CRITICAL";
+type TransactionStatus =
   | "FLAGGED"
   | "APPROVED"
   | "REJECTED"
